@@ -16,9 +16,7 @@ body{{width:1080px;height:{H}px;overflow:hidden;font-family:'Inter',sans-serif;b
 </style></head><body><div class="bg"></div><div class="logo"><img src="logo_full.png"></div>
 <div class="h">{L1}<br><span>{L2}</span></div><div class="phone"><img src="{PH}"></div><div class="tag">{TAG}</div></body></html>'''
 items={
- 'cover_online':dict(BS=1250,H=1920,BGT=640,FR='fr_online.jpg',BX=-170,LT=250,HT=400,FS=92,PT=1170,TT=1580,L1='Онлайн-магазин',L2='за пару минут',PH='c_shop.png',TAG='Без сайта и программиста'),
- 'post1':dict(BS=1080,H=1350,BGT=400,FR='fr_green.jpg',BX=-120,LT=70,HT=220,FS=88,PT=640,TT=1215,L1='Где деньги',L2='из кассы?',PH='c_tovary.png',TAG='Каждая продажа — в отчёте'),
- 'post2':dict(BS=1080,H=1350,BGT=400,FR='fr_suit.jpg',BX=-120,LT=70,HT=220,FS=80,PT=640,TT=1215,L1='Кассир продаёт —',L2='владелец видит всё',PH='c_home.png',TAG='Сотрудники и права доступа'),
+ 'post3':dict(BS=1080,H=1350,BGT=400,FR='fr_beige.jpg',BX=-60,LT=70,HT=220,FS=86,PT=640,TT=1215,L1='Склад без тетрадки —',L2='остатки в телефоне',PH='c_sklad.png',TAG='«Заканчивается» — узнаете первым'),
 }
 for k,v in items.items():
     open(k+'.html','w').write(T.format(**v))
